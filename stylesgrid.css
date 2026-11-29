@@ -1,7 +1,13 @@
 * {
     box-sizing: border-box;
 }
-
+@font-face {
+    font-family: "Akzidenz";
+    src: url("akzidenzgroteskpro_regular.ttf") format("opentype");
+    font-weight: heavy;
+    font-style: normal;
+    font-display: swap;
+}
 body {
     margin: 0;
     padding: 2%;
